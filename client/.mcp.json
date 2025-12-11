@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gdrive": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp-gdrive"]
+    },
+    "google-docs": {
+      "command": "node",
+      "args": ["/Users/michaelpope/poppyai-dev/google-docs-mcp/index.js"]
+    }
+  }
+}
